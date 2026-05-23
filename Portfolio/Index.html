@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+    <title>Portfolio-Nathan LESCAUT</title>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">NL</a>
+        <div class="nav-links" id="navLinks">
+            <ul>
+                <li><a href="#Apropos">A propos</a></li>
+                <li><a href="#Projet">Projet</a></li>
+                <li><a href="#CV">CV</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+        <img src="img/image.png" alt="menu burger" class="menu-burger" id="burger">
+    </nav>
+
+    <section id="Apropos">
+        <h1 class="section-titre">A propos</h1>
+        <div class="apropo-container">
+            <img src="img/moi.png" alt="photo de moi">
+            <div class="apropo-texte">
+                <span class="apropo-subtitle">ÉTUDIANT . PARIS</span>
+                <h1>Bonjour, je suis <br>Nathan LESCAUT</h1>
+                <p>Étudiant en informatique a épitech bachelor.</p>
+                <p>Nouvellement passionné par le développement web et les systèmes.</p>
+                <p>Je viens à l'origine d'une filière économie et gestion a assas.</p>   
+                <p>Je construis des interfaces soignées et des architectures solides.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="Projet">
+        <h1 class="section-titre">Projet</h1>
+        <center>
+            <div class="btn-group">
+                <a href="landing-page/Etodo.html"><h1>Etodo</h1></a>
+                <a href="landing-page/Hack.html"><h1>Hack and juice</h1></a>
+                <a href="landing-page/Yowl.html"><h1>Yowl</h1></a>
+                <a href="landing-page/Next.html"><h1>Next buy</h1></a>
+                <a href="landing-page/Alice.html"><h1>Alice</h1></a>
+                <a href="landing-page/Eliza.html"><h1>Eliza</h1></a>
+                <a href="landing-page/Job.html"><h1>Job Aggregator</h1></a>
+            </div>
+        </center>
+    </section>
+
+    <section id="CV">
+        <h1 class="section-titre">CV</h1>
+        <div class="cv-container">
+            <div class="cv-preview">
+                <img src="img/cv.png" alt="cv">
+            </div>
+            <div class="cv-texte">
+                <h2>Nathan LESCAUT</h2>
+                <p>Étudiant en informatique a épitech bachelor.</p>
+                <p>Nouvellement passionné par le développement web et les systèmes.</p>
+                <p>Je viens à l'origine d'une filière économie et gestion a assas.</p>   
+                <p>Je construis des interfaces soignées et des architectures solides.</p>
+                <a href="img/cv.png" download="cv-Nathan-LESCAUT" class="cv-btn">Télécharger mon CV</a>
+            </div>
+            
+        </div>
+        
+    </section>
+
+    <section id="Contact">
+        <h1 class="section-titre">Contact</h1>
+        <div class="container">
+            <form action="https://formspree.io/f/xzdwgwwy" method="post" class="contact-form">
+                <div class="form">
+                    <input type="text" id="prenom" name="prenom" class="form_input" placeholder=" " required>
+                    <label for="prenom" class="form_label">Prénom</label>
+                </div>
+                <div class="form">
+                    <input type="text" id="nom" name="nom" class="form_input" placeholder=" " required>
+                    <label for="nom" class="form_label">Nom</label>
+                </div>
+                <div class="form">
+                    <input type="email" id="email" name="email" class="form_input" placeholder=" " required>
+                    <label for="email" class="form_label">Email</label>
+                </div>
+                <div class="form">
+                    <input type="text" id="message" name="message" class="form_input" placeholder=" " required>
+                    <label for="message" class="form_label">Message</label>
+                </div>
+                <button type="submit" class="cv-btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        Nathan LESCAUT <br>
+        © 2025 Nathan LESCAUT. Creator.<br><br>
+    </footer>
+
+        <script>
+        const burger = document.getElementById('burger');
+        const navLinks = document.getElementById('navLinks');
+ 
+        burger.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+ 
+        navLinks.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+            });
+        });
+    </script>
+
+</body>
+</html>

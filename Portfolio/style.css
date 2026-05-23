@@ -1,0 +1,338 @@
+*{
+    margin:0;
+    padding:0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+header{
+    height: 100vh;
+    width: 100vw;
+    padding-top: 100px;
+}
+    /*Les élément de la nav barre*/
+.navbar{
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding:30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: #301108;
+}
+
+
+.logo{
+    font-size: 2em;
+    font-weight:bold ;
+    color: #fff;
+}
+
+.nav-links{
+    display: flex;
+}
+
+.nav-links ul {
+    display: flex;
+}
+
+.nav-links li a{
+    display: block;
+    padding:8px 25px;
+    color:#fff;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a::after{
+   content:'';
+   position: absolute;
+   bottom: 0;
+   left: 25px;
+   width: 0px;
+   height: 2px;
+   background: #fff;
+   transition: width 0.35s cubic-bezier(.4,0,.2,1);
+}
+
+.nav-links li a:hover{
+    color: #fff;
+}
+
+.nav-links li a:hover::after{
+    width: calc(100% - 50px)
+}
+/*Mettre mon burger */
+.menu-burger{
+    display: none;
+    width: 35px;
+    cursor: pointer;
+    z-index: 1001;
+    position: relative;
+}
+
+section{
+    min-height:100vh;
+    padding:100px 50px;
+}
+/*élément de mon a propos */
+#Apropos{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.apropo-container{
+    display:flex;
+    align-items: center;
+    gap:50px;
+}
+
+.apropo-container img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.apropo-texte{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    max-width: 500px;
+}
+.apropo-subtitle{
+    font-size:0.85em;
+    letter-spacing: 0.15em;
+    color:#888;
+}
+
+.apropo-texte h1{
+    font-size:3em;
+    line-height: 1.1;
+    font-weight: 700;
+    color:#301108;
+}
+
+.apropo-texte p {
+    color:#555;
+    line-height: 1;
+    margin-bottom: 0px;
+
+}
+
+.section-titre{
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color:#301108;
+    margin-bottom: 40px;
+}
+
+.btn-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    max-width: 1000px;
+}
+ .btn-group a {
+    text-align: center;
+    padding: 5rem 1rem;
+    border: 2px solid #5a2010;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    background: #301108;
+    transition: background 150ms, border-color 150ms;
+}
+
+ .btn-group a:hover {
+    background: #5a2010;
+    border-color: #7a3018;
+}
+
+#cv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cv-container{
+    display:flex;
+    align-items: flex-start;
+    gap: 60px;
+    background: #301108;
+    color:#fff ;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 1000px;
+}
+
+.cv-texte{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 280px;
+}
+
+.cv-texte h2{
+    font-size:1.8em;
+    font-weight:700;
+}
+
+
+.cv-btn{
+    display: inline-block;
+    padding: 0.65rem 1.5rem;
+    background: #7a3018;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    text-align: center;
+    transition: background 150ms, border-color 150ms;
+}
+
+
+.cv-preview{
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 400px;
+}
+
+.cv-preview img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.form{
+    position :relative;
+    width: 100%;
+    height: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.form_input{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border:2px solid #e1e5ee;
+    border-radius: 0.5rem;
+    outline:none;
+    padding:0 1.25rem;
+    background: #fff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: boder-color 160ms ease-in;
+}
+
+.form_input:hover{
+    border-color: #7a3018;
+}
+
+.form_input:focus{
+    border-color: #5a2010;
+
+}
+
+.form_label{
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0 0.5rem;
+    cursor:text;
+    color:#6b6b6b;
+    font-size: 0.95rem;
+    transition:top 200ms ease-in, font-size 200ms ease-in;
+    
+}
+.form_input:focus~.form_label,.form_input:not(:placeholder-shown).form_input:not(:focus)~.form_label{
+    top: -0.1rem;
+    font-size: 0.8rem;
+    color:#5a2010;
+    background: #fff;
+}
+
+.footer{
+    text-align: center;
+    background: #301108;
+    color:#fff;
+}
+
+@media screen and (max-width:900px){
+
+
+    /*Mettre mon burger */
+    .menu-burger{
+        display: block;
+    }
+    /*Les élément de la nav barre*/
+    .nav-links{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(48, 17, 8, 0.88);/*mettre en un peux plus opac qi jai le temps*/
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform:translateX(-100%);
+        transition: transform 0.45s cubic-bezier(.4, 0, .2, 1);
+        z-index:999;
+    }
+
+    .nav-links.open{
+        transform: translateX(0);
+    }
+
+    .nav-links ul{
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .nav-links li a{
+        font-size: 2em;
+        font-weight: 600;
+        color:#fff;
+        padding: 8px 16px;
+    }
+
+    .navbar .nav-links li a::after{
+        left:16px;
+        bottom:4px;
+        height: 3px;
+    }
+    .navbar .nav-links li a:hover::after {
+        width: calc(100% - 32px);
+    }
+    .cv-container{
+        flex-direction:column;
+    }
+    .cv-texte{
+        max-width: 100%;
+    }
+}

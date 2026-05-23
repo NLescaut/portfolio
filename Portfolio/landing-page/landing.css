@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 1.75;
+    max-width: 720px;
+    margin:0 auto;
+    padding: 4rem 2rem;
+}
+
+header{
+    margin-bottom: 5rem;
+    border-bottom: 1px solid #e5e4e0;
+}
+
+.label {
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #999;
+    margin-bottom: 1.25rem;
+}
+
+h1 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+}
+
+.intro {
+    font-size: 1.05rem;
+    color: #555;
+    max-width: 580px;
+}
+
+h2{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+}
+
+.container {
+  background: #1c1c1a;
+  border-radius: 8px;
+  padding: 1.4rem 1.6rem;
+  margin: 1.5rem 0;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.82rem;
+  line-height: 2;
+  color: #fffffa;
+}
+
+.commentaire{
+    color:#949491;
+}

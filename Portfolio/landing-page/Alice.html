@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="landing.css">
+    <title>landing page - Alice</title>
+</head>
+<body>
+   <header>
+        <div class="label">Projet NLP · Python</div>
+        <h1>BookWorm<br/>Analyse automatique de livres</h1>
+        <p>
+          Un outil en ligne de commande qui analyse automatiquement un livre issu de
+          Project Gutenberg et en extrait les informations essentielles grâce au traitement du langage naturel.
+        </p>
+    </header>
+    <section>
+        <h2>Présentation</h2>
+        <p>
+          L'objectif de BookWorm est simple : prendre l'identifiant d'un livre sur Project Gutenberg
+          et retourner en quelques secondes une analyse complète — résumé, personnages, thèmes,
+          richesse lexicale et livres similaires.
+        </p><br>
+        <p>
+          Le projet s'appuie sur des textes libres de droits et plusieurs techniques NLP :
+          extraction d'entités nommées, scoring TF-IDF, similarité cosinus et modélisation de topics.
+        </p>
+    </section><br><br>
+    <section>
+        <h2>Utilisation</h2>
+        <p>
+            Le script s'exécute via des options dédiées suivies de l'identifiant du livre.
+            Par exemple, pour une analyse complète d'Alice's Adventures in Wonderland (ID 11) :
+        </p><br>
+        <div class="container">
+            <div><span class="commantaire"># installer les dépendances </span></div>
+            <p> pip install requirements.txt</p>
+            <div><span class="commentaire"># lancer une analyse complète</span></div>
+            <p>python bookworm.py --card</p>
+        </div>
+    </section><br><br>
+    <section>
+        <h2>Commandes disponibles</h2>
+        <div class="container">
+            <p >--lexdiv</p><br>
+            <p>Affiche les informations statistiques du livre : richesse du vocabulaire et diversité lexicale.</p>
+        </div>
+        <div class="container">
+            <p >--summarize</p>
+            <p>Génère un résumé automatique par extraction des phrases les plus représentatives.</p>
+        </div>
+        <div class="container">
+            <p >--entities</p>
+            <p>Extrait les personnages et les lieux mentionnés dans le texte via NER.</p>
+        </div>
+        <div class="container">
+            <p >--topics</p>
+            <p>Affiche les mots les plus représentatifs et les thèmes dominants du livre.</p>
+        </div>
+        <div class="container">
+            <p>--similar</p>
+            <p>Retourne 5 livres similaires calculés par similarité cosinus sur les vecteurs TF-IDF.</p>
+        </div>
+        <div class="container">
+            <p >--lecardxdiv</p>
+            <p>Réunit toutes les analyses précédentes en une seule commande. La fiche complète du livre.</p>
+        </div>
+    </section>
+</body>
+</html>

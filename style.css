@@ -340,10 +340,7 @@ section{
         align-items: center;
         text-align: center;
     }
-    .apropo-container img{
-        width: 200px;
-        height: 200px;
-    }
+
     .btn-group{
         grid-template-columns: repeat(2,1fr);
     }

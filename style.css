@@ -89,7 +89,7 @@ section{
 }
 /*élément de mon a propos */
 #Apropos{
-    display: flex;
+
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
@@ -221,6 +221,10 @@ section{
     display: block;
 }
 
+.contact-form{
+    max-width: 500px;
+}
+
 .form{
     position :relative;
     width: 100%;
@@ -335,6 +339,7 @@ section{
     .cv-texte{
         max-width: 100%;
     }
+
     .apropo-container{
         flex-direction: column;
         align-items: center;
